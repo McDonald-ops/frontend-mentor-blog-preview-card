@@ -45,8 +45,8 @@ Match:
 
 ### LINKS
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: https://www.frontendmentor.io/solutions/blog-preview-card-with-semantic-html-and-responsive-css-sEwE2M5VQJ
+- Live Site URL:  https://mcdonald-ops.github.io/frontend-mentor-blog-preview-card/
 
 ## MY PROCESS
 
